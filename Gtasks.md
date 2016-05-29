@@ -1,6 +1,6 @@
 现在待集成的framework：
 
-&nbsp;&nbsp;&nbsp;&nbsp;1.jetty   //容器  
+&nbsp;&nbsp;&nbsp;&nbsp;1.jetty   //容器  [2016-05-29]   
 &nbsp;&nbsp;&nbsp;&nbsp;2.spring-boot   //容器  
 &nbsp;&nbsp;&nbsp;&nbsp;3.spring-transation   //事务  
 &nbsp;&nbsp;&nbsp;&nbsp;4.spring-data-redis  //data    
